@@ -55,8 +55,9 @@ I'm a backend engineer who builds and operates high-scale fintech and crypto sys
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VarunV991&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VarunV991&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://img.shields.io/github/followers/VarunV991?label=Followers&style=for-the-badge&color=0A66C2&logo=github&logoColor=white" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/VarunV991?label=Stars&style=for-the-badge&color=D14836&logo=github&logoColor=white" alt="Stars" />
+  <img src="https://komarev.com/ghpvc/?username=VarunV991&label=Profile%20Views&style=for-the-badge&color=6DB33F" alt="Profile Views" />
 </p>
 
 ## Connect With Me
