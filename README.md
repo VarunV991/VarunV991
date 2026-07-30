@@ -1,64 +1,71 @@
-## Hi there 👋, I'm Varun. 
+<h1 align="center">Hi, I'm Varun Velusamy 👋</h1>
+<h3 align="center">Backend Software Engineer @ PayPal — Fintech & Crypto Systems</h3>
 
-<img align="right" height="270px" width="450px" alt="GIF" src="https://miro.medium.com/max/1360/0*gqO3slLmGb4mUeje.gif" />
-
-<h4>Backend Developer</h4>
+<p align="center">
+  <a href="https://www.linkedin.com/in/varun-velusamy/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:varunofficial99@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ## About Me
 
-I am currently working as a Software Engineer II in PayPal.
-<br>
-<br>
-My domain of interest lies in the field of Backend Development using Java, Spring Boot.
-<br><br><br>
+I'm a backend engineer who builds and operates high-scale fintech and crypto systems where correctness, security, and reliability are non-negotiable. At **PayPal**, I work on payment, stablecoin, and reconciliation-heavy workflows under regulatory and time-sensitive constraints, supporting enterprise partners and millions of users.
 
-## Technologies and Tools used by me
+- 🏦 Currently building on a crypto trading platform processing **$6B+ TPV** and serving **7M+ users**
+- 🌍 Shipped cross-border **PYUSD ↔ Xoom** stablecoin payout flows across **150+ countries**
+- 🔗 Own an external-facing orchestration gateway for enterprise crypto transfers (Hyperwallet) used by partners like **Google** and **Toptal**
+- ⚡ Delivered backend systems for a time-critical **$2B+** crypto distribution under regulatory deadlines
+- 🎓 B.Tech CSE, Vellore Institute of Technology (CGPA 9.18) · Published research in **IJERT** on safe-route recommendation systems
 
-<p align="center">
-  <a href="#">
-    <img src="https://github.com/VarunV991/VarunV991/blob/master/Assets/dev/languages/html.svg" alt="html" style="vertical-align:top; margin:6px 4px">
-  </a> 
- <a href="#">
-    <img src="https://github.com/VarunV991/VarunV991/blob/master/Assets/dev/languages/css3.svg" alt="css3" style="vertical-align:top; margin:6px 4px">
-  </a> 
- <a href="#">
-    <img src="https://github.com/VarunV991/VarunV991/blob/master/Assets/dev/languages/js.svg" alt="js" style="vertical-align:top; margin:6px 4px">
-  </a> 
-  <a href="#">
-    <img src="https://github.com/VarunV991/VarunV991/blob/master/Assets/dev/languages/java.svg" alt="java" style="vertical-align:top; margin:6px 4px">
-  </a>  
-  <a href="#">
-    <img src="https://github.com/VarunV991/VarunV991/blob/master/Assets/dev/languages/python.svg" alt="python" style="vertical-align:top; margin:6px 4px">
-  </a> 
-</p>
+## Tech Stack
 
 <p align="center">
-  <a href="#">
-    <img src="https://github.com/VarunV991/VarunV991/blob/master/Assets/dev/misc/datascience.svg" alt="datascience" style="vertical-align:top; margin:6px 4px">
-  </a> 
-  <a href="#">
-    <img src="https://github.com/VarunV991/VarunV991/blob/master/Assets/dev/misc/web.svg" alt="web" style="vertical-align:top; margin:6px 4px">
-  </a> 
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Microservices-000000?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Microservices" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 </p>
 <p align="center">
-  <a href="#">
-    <img src="https://github.com/VarunV991/VarunV991/blob/master/Assets/dev/frameworks/bootstrap.svg" alt="bootstrap" style="vertical-align:top; margin:6px 4px">
-  </a> 
-  <a href="#">
-    <img src="https://github.com/VarunV991/VarunV991/blob/master/Assets/dev/frameworks/jquery.svg" alt="jquery" style="vertical-align:top; margin:6px 4px">
-  </a> 
-  <a href="#">
-    <img src="https://github.com/VarunV991/VarunV991/blob/master/Assets/dev/frameworks/nodejs.svg" alt="nodejs" style="vertical-align:top; margin:6px 4px">
-  </a> 
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="GCP" />
+  <img src="https://img.shields.io/badge/REST%20APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
 </p>
 
-<h2>Connect with me<img align="center" src="https://github.com/VarunV991/VarunV991/blob/master/Assets/Handshake.gif" height="33px" /></h2> 
-<div align='center'> 
+## Experience
+
+**PayPal** — Software Engineer · *Sept 2022 – Present* · Chennai
+- Built backend features for a high-throughput crypto trading platform processing $6B+ TPV in 2025, serving 7M+ users
+- Designed cross-border remittance flows integrating PYUSD with Xoom for compliant stablecoin payouts across 150+ countries via partners such as Cebuana and YellowCard
+- Owned an enterprise crypto transfer orchestration gateway (Hyperwallet) — auth, idempotency, retries, rate limiting, reconciliation, and compliance orchestration
+- Delivered backend systems for a time-critical $2B+ crypto distribution to Celsius customers, meeting regulatory timelines
+- Recipient of PayPal's **Spot Award** for end-to-end ownership across Payments, Settlement, and Activities domains
+
+**Societe Generale GSC** — Software Engineer · *Jul 2021 – Sept 2022* · Bengaluru
+- Built and operated Spring Boot microservices on Azure, processing 1M+ records/day with fully automated CI/CD
+- Delivered an application-wide preferences platform, standardizing user configuration management across services
+- Built a lightweight integration layer for external vendor trade data reconciliation with fault-tolerant data exchange
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=VarunV991&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VarunV991&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+</p>
+
+## Connect With Me
+
+<p align="center">
   <a href="https://www.linkedin.com/in/varun-velusamy/">
-    <img align="left" alt="Varun | Linkedin" width="24px" src="https://github.com/VarunV991/VarunV991/blob/master/Assets/Linkedin.svg" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:varunmumbai99@gmail.com">
-    <img align="left" alt="Varun | Gmail" width="26px" src="https://github.com/VarunV991/VarunV991/blob/master/Assets/Gmail.svg" />
+  <a href="mailto:varunofficial99@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-<br>
-</div>
+</p>
