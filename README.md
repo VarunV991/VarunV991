@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Varun Velusamy 👋</h1>
-<h3 align="center">Backend Software Engineer @ PayPal — Fintech & Crypto Systems</h3>
+<h3 align="center">Senior Software Engineer @ PayPal | Fintech & Crypto Systems</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/varun-velusamy/">
@@ -15,9 +15,10 @@
 I'm a backend engineer who builds and operates high-scale fintech and crypto systems where correctness, security, and reliability are non-negotiable. At **PayPal**, I work on payment, stablecoin, and reconciliation-heavy workflows under regulatory and time-sensitive constraints, supporting enterprise partners and millions of users.
 
 - 🏦 Currently building on a crypto trading platform processing **$6B+ TPV** and serving **7M+ users**
-- 🌍 Shipped cross-border **PYUSD ↔ Xoom** stablecoin payout flows across **150+ countries**
+- 🚀 Developed the trade platform and reconciliation changes that enabled **crypto (PYUSD) across 70 countries**, leading two junior engineers
+- 🌍 Shipped the cross-border stablecoin flows integrating **PYUSD settlement into Xoom**, whose payout network spans **150+ countries**
 - 🔗 Own an external-facing orchestration gateway for enterprise crypto transfers (Hyperwallet) used by partners like **Google** and **Toptal**
-- ⚡ Delivered backend systems for a time-critical **$2B+** crypto distribution under regulatory deadlines
+- ⚡ Delivered backend systems for PayPal's share of the **$2B+** Celsius crypto distribution, under a fixed regulatory deadline
 - 🎓 B.Tech CSE, Vellore Institute of Technology (CGPA 9.18) · Published research in **IJERT** on safe-route recommendation systems
 
 ## Tech Stack
@@ -27,7 +28,7 @@ I'm a backend engineer who builds and operates high-scale fintech and crypto sys
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/Microservices-000000?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Microservices" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 </p>
@@ -35,30 +36,40 @@ I'm a backend engineer who builds and operates high-scale fintech and crypto sys
   <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="GCP" />
   <img src="https://img.shields.io/badge/REST%20APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="REST APIs" />
   <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD" />
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
 </p>
+
+## Featured Project
+
+**[OmniHook](https://github.com/VarunV991/OmniHook)**: a local-first webhook inbox written in Go. It captures, verifies, and replays webhooks from Stripe, GitHub, Shopify, Razorpay, and Standard Webhooks providers, with all data kept in a local SQLite file.
 
 ## Experience
 
-**PayPal** — Software Engineer · *Sept 2022 – Present* · Chennai
+**PayPal** · Chennai
+
+*Senior Software Engineer · Sept 2026 – Present*
+- Own the enterprise crypto transfer gateway and the trade and reconciliation flows for crypto in 70 countries
+- Migrating existing crypto platform components to GCP
+- Primary code reviewer and escalation point for production debugging, within and beyond my scrum team
+
+*Software Engineer 2 · Sept 2022 – Sept 2026*
 - Built backend features for a high-throughput crypto trading platform processing $6B+ TPV in 2025, serving 7M+ users
-- Designed cross-border remittance flows integrating PYUSD with Xoom for compliant stablecoin payouts across 150+ countries via partners such as Cebuana and YellowCard
-- Owned an enterprise crypto transfer orchestration gateway (Hyperwallet) — auth, idempotency, retries, rate limiting, reconciliation, and compliance orchestration
-- Delivered backend systems for a time-critical $2B+ crypto distribution to Celsius customers, meeting regulatory timelines
-- Recipient of PayPal's **Spot Award** for end-to-end ownership across Payments, Settlement, and Activities domains
+- Developed the trade platform and reconciliation changes that enabled crypto (PYUSD) across 70 countries, leading two junior engineers
+- Owned an enterprise crypto transfer orchestration gateway, covering authentication, idempotency, retries, rate limiting, reconciliation, and compliance orchestration
+- Designed the cross-border remittance flows integrating PYUSD settlement into Xoom, with partners such as Cebuana Lhuillier and Yellow Card
+- Delivered backend systems for PayPal's share of the $2B+ Celsius crypto distribution, with zero double-disbursement incidents
 
-**Societe Generale GSC** — Software Engineer · *Jul 2021 – Sept 2022* · Bengaluru
-- Built and operated Spring Boot microservices on Azure, processing 1M+ records/day with fully automated CI/CD
+**Societe Generale GSC** · Bengaluru
+
+*Software Engineer · Jul 2021 – Sept 2022*
+- Built and operated Spring Boot microservices processing 1M+ records daily, with automated CI/CD
 - Delivered an application-wide preferences platform, standardizing user configuration management across services
-- Built a lightweight integration layer for external vendor trade data reconciliation with fault-tolerant data exchange
+- Designed a Python and Flask adapter integrating an external vendor system for trade data reconciliation
 
-## GitHub Stats
+## Awards
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/VarunV991?label=Followers&style=for-the-badge&color=0A66C2&logo=github&logoColor=white" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/VarunV991?label=Stars&style=for-the-badge&color=D14836&logo=github&logoColor=white" alt="Stars" />
-  <img src="https://komarev.com/ghpvc/?username=VarunV991&label=Profile%20Views&style=for-the-badge&color=6DB33F" alt="Profile Views" />
-</p>
+- 7th place, BeatCTF 2026, a PayPal-wide security capture-the-flag competition
+- Global Top 50, PayPal IdeaHack 2024, for a stablecoin-powered wallet network concept
+- Spot Award, PayPal, for end-to-end ownership across Payments, Settlement, and Activities
 
 ## Connect With Me
 
